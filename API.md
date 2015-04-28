@@ -16,7 +16,7 @@ List available connectors.
 
 Example response:
 
-```
+```json
 [
   {
     "label":"InSTEDD MBuilder",
@@ -45,7 +45,7 @@ Parameters:
 
 Example response:
 
-```
+```json
 {
   "label":"InSTEDD Verboice",
   "path":"",
@@ -77,7 +77,7 @@ Parameters:
 
 Example response querying Verboice applications:
 
-```
+```json
 {
   "label":"Applications",
   "type":"entity_set",
