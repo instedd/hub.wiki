@@ -113,6 +113,7 @@ Example response:
 {
   "event_handlers":[
     {
+      "id":1,
       "name":"Store Phone Number",
       "enabled":true,
       "event":{
@@ -138,6 +139,7 @@ Example response:
       }
     },
     {
+      "id":2,
       "name":"Send SMS",
       "enabled":true,
       "event":{
