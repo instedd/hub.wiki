@@ -165,3 +165,59 @@ Example response:
   ]
 }
 ```
+
+### Create event handler
+
+Creates a new event handler.
+
+`POST /api/event_handlers`
+
+* Requires authentication: yes
+
+Parameters:
+
+* **name**: event handler name
+* **enabled**: enabled flag (true|false)
+* **event**
+  * **connector**: connector guid for event connector
+  * **path**: connector path for event connector
+* **action**
+  * **connector**: connector guid for action connector
+  * **path**: connector path for action connector  
+* **binding**: bindings between event and action connectors
+
+Example request:
+
+```
+{
+  "name":"Send SMS",
+  "enabled":true,
+  "event":{
+    "connector":"dc2ff9aa-2a22-6234-c0e4-34e84b64fa0f",
+    "path":"projects/2/call_flows/26/$events/call_finished"
+  },
+  "action":{
+    "connector":"ce3d61a0-6ff3-4c34-cedb-03deae5da368",
+    "path":"applications/1/$actions/trigger_4"
+  },
+  "binding":{
+    "type":"struct",
+    "members":{
+      "sms_number":{
+        "type":"literal",
+        "value":"1234-6789",
+      },
+      "reply":[
+        "vars",
+        "response"
+      ]
+    }
+  }
+}
+```
+
+Example response:
+
+```
+{"success":true}
+```
