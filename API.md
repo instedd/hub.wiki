@@ -190,7 +190,7 @@ Parameters:
 
 Example request:
 
-```
+```json
 {
   "name":"Send SMS",
   "enabled":true,
@@ -220,6 +220,24 @@ Example request:
 
 Example response:
 
+```json
+{"success":true}
 ```
+
+### Delete event handler
+
+Deletes an existing event handler.
+
+`DELETE /api/event_handlers/<id>`
+
+* Requires authentication: yes
+
+Parameters:
+
+* **id**: id of the event handler to be deleted
+
+Example response:
+
+```json
 {"success":true}
 ```
