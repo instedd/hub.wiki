@@ -221,7 +221,7 @@ Example request:
 Example response:
 
 ```json
-{"success":true, id:17}
+{"success":true, "id":17}
 ```
 
 ### Delete event handler
